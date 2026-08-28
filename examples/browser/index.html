@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Queens Puzzle Engine browser example</title>
+    <style>
+      body { max-width: 72rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.5 system-ui, sans-serif; }
+      button { padding: 0.65rem 1rem; cursor: pointer; }
+      pre { overflow: auto; padding: 1rem; background: #101827; color: #e5e7eb; border-radius: 0.5rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Queens Puzzle Engine</h1>
+    <p>This example imports the compiled browser-safe engine directly from <code>dist/</code>.</p>
+    <button id="generate" type="button">Generate a 7×7 puzzle</button>
+    <pre id="output">Build the package, serve the repository root, then generate a puzzle.</pre>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alwaysaladdin/queens-game-engine/raw/main/schema/puzzle.schema.json",
+  "title": "Colored-region Queens Puzzle",
+  "description": "Portable format used by Queens Puzzle Engine schema version 1.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "size", "regions", "solution"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "size": { "type": "integer", "enum": [7, 8, 9, 10, 11, 12] },
+    "seed": { "type": "string", "minLength": 1 },
+    "regions": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 12,
+      "items": {
+        "type": "array",
+        "minItems": 7,
+        "maxItems": 12,
+        "items": { "type": "integer", "minimum": 0, "maximum": 11 }
+      }
+    },
+    "solution": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["row", "col", "regionId"],
+        "properties": {
+          "row": { "type": "integer", "minimum": 0, "maximum": 11 },
+          "col": { "type": "integer", "minimum": 0, "maximum": 11 },
+          "regionId": { "type": "integer", "minimum": 0, "maximum": 11 }
+        }
+      }
+    }
+  }
+}

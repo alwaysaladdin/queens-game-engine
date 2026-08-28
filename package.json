@@ -1,0 +1,61 @@
+{
+  "name": "@queensgamers/engine",
+  "version": "0.1.0",
+  "description": "A browser-first TypeScript engine for generating, validating, and solving colored-region Queens puzzles.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "homepage": "https://queensgamers.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alwaysaladdin/queens-game-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alwaysaladdin/queens-game-engine/issues"
+  },
+  "keywords": [
+    "queens-game",
+    "queens-puzzle",
+    "logic-puzzle",
+    "puzzle-generator",
+    "puzzle-solver",
+    "typescript",
+    "backtracking",
+    "constraint-satisfaction"
+  ],
+  "files": [
+    "dist",
+    "schema",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "queens-puzzle": "./dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "pnpm typecheck && pnpm test && pnpm build",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

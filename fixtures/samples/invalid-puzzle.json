@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "size": 7,
+  "regions": [
+    [1, 1, 1, 1, 1, 1, 0],
+    [1, 1, 1, 1, 1, 1, 1],
+    [2, 2, 2, 2, 2, 2, 1],
+    [2, 2, 3, 3, 2, 2, 4],
+    [2, 2, 5, 4, 4, 2, 4],
+    [2, 5, 5, 4, 4, 4, 4],
+    [5, 5, 5, 6, 4, 4, 4]
+  ],
+  "solution": [
+    { "row": 0, "col": 6, "regionId": 0 },
+    { "row": 1, "col": 5, "regionId": 1 },
+    { "row": 2, "col": 0, "regionId": 2 },
+    { "row": 3, "col": 2, "regionId": 3 },
+    { "row": 4, "col": 4, "regionId": 4 },
+    { "row": 5, "col": 1, "regionId": 5 },
+    { "row": 6, "col": 3, "regionId": 6 }
+  ],
+  "seed": "intentionally-invalid-diagonal-touch"
+}
